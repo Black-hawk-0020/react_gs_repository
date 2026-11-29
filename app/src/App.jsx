@@ -1,7 +1,10 @@
 import "./App.css";
-
+import Cinema from "./components/Cinema";
 function App() {
-  return <></>;
+  return (<> 
+  <Cinema/>
+  
+   </>);
 }
 
 export default App;
